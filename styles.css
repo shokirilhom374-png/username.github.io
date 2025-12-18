@@ -1,0 +1,54 @@
+.name {
+  text-align: center;
+  margin-bottom: 10px;
+  margin-top: 0px;
+  margin-left: 250px;
+  margin-right: 250px;
+  font-size: 40px;
+}
+
+.row {
+  display: flex;
+  gap: 5px;
+  justify-content: space-evenly;
+  padding: 10px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+  text-shadow: 1px 0 1px rgba(197, 12, 12, 1);
+}
+
+.myself {
+  text-align: center;
+  font-size: 40px;
+  font-weight: bolder;
+  margin-top: 10px;
+  margin-left: 350px;
+  margin-right: 350px;
+  margin-bottom: 20px;
+}
+
+.Personal {
+  border: dashed;
+  border-width: 1px;
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 10px;
+  margin: 10px;
+}
+
+.lifestyle {
+  border: dashed;
+  border-width: 1px;
+  text-align: center;
+  padding: 10px;
+}
+
+.dreams {
+  border: dashed;
+  border-width: 1px;
+  text-align: left;
+  padding: 10px;
+}
+
+.purpose {
+  text-align: center;
+}
